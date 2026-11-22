@@ -41,7 +41,7 @@ The objective is not just to complete questions, but to:
 | 18 Nov | Find Middle of Linked List | Next Greater Element | [done] |
 | 19 Nov | Jump Game - I | Heapify Algorithm | [done] |
 | 20 Nov | Power Set | Level Order Traversal | [done] |
-| 21 Nov | Insert a given node in BST | Flood fill algorithm | [ ] |
+| 21 Nov | Insert a given node in BST | Flood fill algorithm | [done] |
 | 22 Nov | Frog jump with K distances | Trie Implementation and Advanced Operations | [ ] |
 | 23 Nov | Kadane's Algorithm | Find the intersection point of Y LL | [ ] |
 | 24 Nov | Longest Consecutive Sequence in an Array | Next Greater Element - 2 | [ ] |

@@ -81,7 +81,7 @@ The objective is not just to complete questions, but to:
 | 23 Dec | Topological sort or Kahn's algorithm | Length of loop in LL | [ ] |
 | 24 Dec | Minimum time taken to burn the BT from a given Node | 3 Sum | [ ] |
 | 25 Dec | Count subarrays with given sum | Insert Interval | [ ] |
-| 26 Dec | Course Schedule II | Kth Smallest and Largest element in BST | [ ] |
+| 26 Dec | Course Schedule II | Kth Smallest and Largest element in BST | [done] |
 | 27 Dec | Combination Sum II | Sliding Window Maximum | [ ] |
 | 28 Dec | Partition a set into two subsets with minimum absolute sum difference | Vertical Order Traversal | [ ] |
 | 29 Dec | Reverse a LL | Find Nth root of a number | [ ] |

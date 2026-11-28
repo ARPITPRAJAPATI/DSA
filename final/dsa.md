@@ -43,9 +43,9 @@ The objective is not just to complete questions, but to:
 | 20 Nov | Power Set | Level Order Traversal | [done] |
 | 21 Nov | Insert a given node in BST | Flood fill algorithm | [done] |
 | 22 Nov | Frog jump with K distances | Trie Implementation and Advanced Operations | [ ] |
-| 23 Nov | Kadane's Algorithm | Find the intersection point of Y LL | [ ] |
-| 24 Nov | Longest Consecutive Sequence in an Array | Next Greater Element - 2 | [ ] |
-| 25 Nov | Find minimum in Rotated Sorted Array | Valid Parenthesis Checker | [ ] |
+| 23 Nov | Kadane's Algorithm | Find the intersection point of Y LL | [done] |
+| 24 Nov | Longest Consecutive Sequence in an Array | Next Greater Element - 2 | [done] |
+| 25 Nov | Find minimum in Rotated Sorted Array | Valid Parenthesis Checker | [done] |
 | 26 Nov | Number of islands | House robber | [ ] |
 | 27 Nov | Check if LL is palindrome or not | Maximum Width of BT | [done] |
 | 28 Nov | Stock span problem | Search in rotated sorted array-II | [ ] |

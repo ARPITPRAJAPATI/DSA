@@ -42,7 +42,7 @@ The objective is not just to complete questions, but to:
 | 19 Nov | Jump Game - I | Heapify Algorithm | [done] |
 | 20 Nov | Power Set | Level Order Traversal | [done] |
 | 21 Nov | Insert a given node in BST | Flood fill algorithm | [done] |
-| 22 Nov | Frog jump with K distances | Trie Implementation and Advanced Operations | [ ] |
+| 22 Nov | Frog jump with K distances | Trie Implementation and Advanced Operations | [done] |
 | 23 Nov | Kadane's Algorithm | Find the intersection point of Y LL | [done] |
 | 24 Nov | Longest Consecutive Sequence in an Array | Next Greater Element - 2 | [done] |
 | 25 Nov | Find minimum in Rotated Sorted Array | Valid Parenthesis Checker | [done] |

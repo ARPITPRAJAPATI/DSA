@@ -48,8 +48,8 @@ The objective is not just to complete questions, but to:
 | 25 Nov | Find minimum in Rotated Sorted Array | Valid Parenthesis Checker | [done] |
 | 26 Nov | Number of islands | House robber | [ ] |
 | 27 Nov | Check if LL is palindrome or not | Maximum Width of BT | [done] |
-| 28 Nov | Stock span problem | Search in rotated sorted array-II | [ ] |
-| 29 Nov | Majority Element-II | Generate Parentheses | [ ] |
+| 28 Nov | Stock span problem | Search in rotated sorted array-II | [done] |
+| 29 Nov | Majority Element-II | Generate Parentheses | [done] |
 | 30 Nov | Rotten Oranges | LCA in BST | [ ] |
 
 ## December 2026

@@ -46,11 +46,11 @@ The objective is not just to complete questions, but to:
 | 23 Nov | Kadane's Algorithm | Find the intersection point of Y LL | [done] |
 | 24 Nov | Longest Consecutive Sequence in an Array | Next Greater Element - 2 | [done] |
 | 25 Nov | Find minimum in Rotated Sorted Array | Valid Parenthesis Checker | [done] |
-| 26 Nov | Number of islands | House robber | [ ] |
+| 26 Nov | Number of islands | House robber | [done] |
 | 27 Nov | Check if LL is palindrome or not | Maximum Width of BT | [done] |
 | 28 Nov | Stock span problem | Search in rotated sorted array-II | [done] |
 | 29 Nov | Majority Element-II | Generate Parentheses | [done] |
-| 30 Nov | Rotten Oranges | LCA in BST | [ ] |
+| 30 Nov | Rotten Oranges | LCA in BST | [done] |
 
 ## December 2026
 

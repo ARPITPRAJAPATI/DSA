@@ -57,7 +57,7 @@ The objective is not just to complete questions, but to:
 | Date | Question 1 | Question 2 | Completed |
 |---|---|---|---|
 | 01 Dec | Maximum Points You Can Obtain from Cards | Candy | [done] |
-| 02 Dec | Ninja's training | Build heap from a given Array | [ ] |
+| 02 Dec | Ninja's training | Build heap from a given Array | [done] |
 | 03 Dec | Distance of nearest cell having one | Longest Word with All Prefixes | [ ] |
 | 04 Dec | Rabin Karp Algorithm | Right/Left View of BT | [ ] |
 | 05 Dec | Detect a loop in LL | Power Set Bit Manipulation | [ ] |

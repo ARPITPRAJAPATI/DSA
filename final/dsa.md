@@ -60,7 +60,7 @@ The objective is not just to complete questions, but to:
 | 02 Dec | Ninja's training | Build heap from a given Array | [done] |
 | 03 Dec | Distance of nearest cell having one | Longest Word with All Prefixes | [done] |
 | 04 Dec | Rabin Karp Algorithm | Right/Left View of BT | [done] |
-| 05 Dec | Detect a loop in LL | Power Set Bit Manipulation | [ ] |
+| 05 Dec | Detect a loop in LL | Power Set Bit Manipulation | [done] |
 | 06 Dec | Sum of Subarray Minimums | Surrounded Regions | [ ] |
 | 07 Dec | Single element in sorted array | Unique paths II | [ ] |
 | 08 Dec | Longest subarray with sum K | Maximum Product Subarray in an Array | [ ] |

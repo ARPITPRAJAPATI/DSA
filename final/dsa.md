@@ -42,7 +42,7 @@ The objective is not just to complete questions, but to:
 | 19 Nov | Jump Game - I | Heapify Algorithm | [done] |
 | 20 Nov | Power Set | Level Order Traversal | [done] |
 | 21 Nov | Insert a given node in BST | Flood fill algorithm | [done] |
-| 22 Nov | Frog jump with K distances | Trie Implementation and Advanced Operations | [done] |
+| 22 Nov | Frog jump with K distances | Trie Implementation and Advanced Operations ^| [done] |
 | 23 Nov | Kadane's Algorithm | Find the intersection point of Y LL | [done] |
 | 24 Nov | Longest Consecutive Sequence in an Array | Next Greater Element - 2 | [done] |
 | 25 Nov | Find minimum in Rotated Sorted Array | Valid Parenthesis Checker | [done] |
@@ -58,10 +58,10 @@ The objective is not just to complete questions, but to:
 |---|---|---|---|
 | 01 Dec | Maximum Points You Can Obtain from Cards | Candy | [done] |
 | 02 Dec | Ninja's training | Build heap from a given Array | [done] |
-| 03 Dec | Distance of nearest cell having one | Longest Word with All Prefixes | [done] |
+| 03 Dec | Distance of nearest cell having one | Longest Word with All Prefixes ^| [done] |
 | 04 Dec | Rabin Karp Algorithm | Right/Left View of BT | [done] |
 | 05 Dec | Detect a loop in LL | Power Set Bit Manipulation | [done] |
-| 06 Dec | Sum of Subarray Minimums | Surrounded Regions | [ ] |
+| 06 Dec | Sum of Subarray Minimums | Surrounded Regions^ | [done] |
 | 07 Dec | Single element in sorted array | Unique paths II | [ ] |
 | 08 Dec | Longest subarray with sum K | Maximum Product Subarray in an Array | [ ] |
 | 09 Dec | Delete a node in BST | Number of distinct islands | [ ] |

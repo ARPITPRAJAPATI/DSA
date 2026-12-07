@@ -62,7 +62,7 @@ The objective is not just to complete questions, but to:
 | 04 Dec | Rabin Karp Algorithm | Right/Left View of BT | [done] |
 | 05 Dec | Detect a loop in LL | Power Set Bit Manipulation | [done] |
 | 06 Dec | Sum of Subarray Minimums | Surrounded Regions^ | [done] |
-| 07 Dec | Single element in sorted array | Unique paths II | [ ] |
+| 07 Dec | Single element in sorted array | Unique paths II^ | [done] |
 | 08 Dec | Longest subarray with sum K | Maximum Product Subarray in an Array | [ ] |
 | 09 Dec | Delete a node in BST | Number of distinct islands | [ ] |
 | 10 Dec | Letter Combinations of a Phone Number | Remove Nth node from the back of the LL | [ ] |

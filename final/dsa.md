@@ -65,8 +65,8 @@ The objective is not just to complete questions, but to:
 | 07 Dec | Single element in sorted array | Unique paths II^ | [done] |
 | 08 Dec | Longest subarray with sum K^ | Maximum Product Subarray in an Array | [done] |
 | 09 Dec | Delete a node in BST | Number of distinct islands | [ ] |
-| 10 Dec | Letter Combinations of a Phone Number | Remove Nth node from the back of the LL | [ ] |
-| 11 Dec | Top View of BT | Max Consecutive Ones III | [ ] |
+| 10 Dec | Letter Combinations of a Phone Number | Remove Nth node from the back of the LL | [done] |
+| 11 Dec | Top View of BT | Max Consecutive Ones III | [done] |
 | 12 Dec | Best time to buy and sell stock with transaction fees | Detect a cycle in an undirected graph | [ ] |
 | 13 Dec | Sum of Subarray Ranges | Print all primes till N | [ ] |
 | 14 Dec | Search in 2D matrix - II | N meetings in one room | [ ] |

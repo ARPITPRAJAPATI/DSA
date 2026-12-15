@@ -70,7 +70,7 @@ The objective is not just to complete questions, but to:
 | 12 Dec | Best time to buy and sell stock with transaction fees | Detect a cycle in an undirected graph | [done] |
 | 13 Dec | Sum of Subarray Ranges | Print all primes till N | [done] |
 | 14 Dec | Search in 2D matrix - II | N meetings in one room | [done] |
-| 15 Dec | Sort an array of 0's 1's and 2's | Bipartite graph | [ ] |
+| 15 Dec | Sort an array of 0's 1's and 2's | Bipartite graph | [done] |
 | 16 Dec | Print all nodes at a distance of K in BT | Find the starting point in LL | [ ] |
 | 17 Dec | Best time to buy and sell stock IV | Combination Sum | [ ] |
 | 18 Dec | Inorder successor and predecessor in BST | Detect a cycle in a directed graph | [ ] |

@@ -72,7 +72,7 @@ The objective is not just to complete questions, but to:
 | 14 Dec | Search in 2D matrix - II | N meetings in one room | [done] |
 | 15 Dec | Sort an array of 0's 1's and 2's | Bipartite graph^ | [done] |
 | 16 Dec | Print all nodes at a distance of K in BT | Find the starting point in LL^2 | [done] |
-| 17 Dec | Best time to buy and sell stock IV | Combination Sum | [ ] |
+| 17 Dec | Best time to buy and sell stock IV | Combination Sum | [done] |
 | 18 Dec | Inorder successor and predecessor in BST | Detect a cycle in a directed graph | [ ] |
 | 19 Dec | Longest Repeating Character Replacement | Remove K Digits | [ ] |
 | 20 Dec | Single Number - II | Z function | [ ] |

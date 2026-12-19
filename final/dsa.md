@@ -73,8 +73,8 @@ The objective is not just to complete questions, but to:
 | 15 Dec | Sort an array of 0's 1's and 2's | Bipartite graph^ | [done] |
 | 16 Dec | Print all nodes at a distance of K in BT | Find the starting point in LL^2 | [done] |
 | 17 Dec | Best time to buy and sell stock IV | Combination Sum | [done] |
-| 18 Dec | Inorder successor and predecessor in BST | Detect a cycle in a directed graph | [ ] |
-| 19 Dec | Longest Repeating Character Replacement | Remove K Digits | [ ] |
+| 18 Dec | Inorder successor and predecessor in BST | Detect a cycle in a directed graph | [done] |
+| 19 Dec | Longest Repeating Character Replacement | Remove K Digits | [done] |
 | 20 Dec | Single Number - II | Z function | [ ] |
 | 21 Dec | Number of distinct substrings in a string | Implement Min Heap | [ ] |
 | 22 Dec | Find Peak Element - II | 0 and 1 Knapsack | [ ] |

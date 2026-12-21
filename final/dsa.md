@@ -76,7 +76,7 @@ The objective is not just to complete questions, but to:
 | 18 Dec | Inorder successor and predecessor in BST | Detect a cycle in a directed graph | [done] |
 | 19 Dec | Longest Repeating Character Replacement | Remove K Digits | [done] |
 | 20 Dec | Single Number - II | Z function | [ ] |
-| 21 Dec | Number of distinct substrings in a string | Implement Min Heap | [ ] |
+| 21 Dec | Number of distinct substrings in a string | Implement Min Heap | [done] |
 | 22 Dec | Find Peak Element - II | 0 and 1 Knapsack | [ ] |
 | 23 Dec | Topological sort or Kahn's algorithm | Length of loop in LL | [ ] |
 | 24 Dec | Minimum time taken to burn the BT from a given Node | 3 Sum | [ ] |
